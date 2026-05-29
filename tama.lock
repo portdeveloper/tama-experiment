@@ -1,0 +1,27 @@
+version = 1
+
+[resolved]
+"lake.verity.input_rev" = "9b0114efcc0af589af63dd3f2eafcdf1a24dbf1e"
+"lake.verity.rev" = "9b0114efcc0af589af63dd3f2eafcdf1a24dbf1e"
+"lake.verity.url" = "https://github.com/lfglabs-dev/verity.git"
+lean_toolchain = "leanprover/lean4:v4.22.0"
+solc = "0.8.33"
+verity_git = "https://github.com/lfglabs-dev/verity.git"
+verity_rev = "9b0114efcc0af589af63dd3f2eafcdf1a24dbf1e"
+
+[inputs]
+"foundry.toml" = "61f08413416c82d3fbc2e89988fe402fbfea3f877c954d108d109b2dd4bebf54"
+"lake-manifest.json" = "0dc2c827823f9513e1c8276b7c3a01f0997c6c4523cf2d041a7c7f4189d5e4f9"
+"lakefile.toml" = "9144c24a76ab4c1b694a267fbc94887e0bc64c87b7a73918091b77607af31b3e"
+lean-toolchain = "8f6680f8389e8adee06cb2bd44372c6d60dce0e8301630b61a99a5642d1bd71b"
+"tama.toml" = "8ac10c1455b9ffda9a53c139f8eb86ba4f73c3005be6b4bd8fabade0f93f02af"
+"verity/proof/MyProtocol/Proof.lean" = "b9ec089eac28984282ca208f3f5622167218d0f4d7918b44204989c1bae43919"
+"verity/spec/MyProtocol/Spec.lean" = "7472e6e63750a5ddf409279bffe42ced8aadba0ae2b9c78971f84c1f18585b9d"
+"verity/src/MyProtocol.lean" = "e256544a50afdbc54ecb3f6178b21e44549f258597a659ffa141a6ca832aa398"
+
+[yul]
+evm_version = "cancun"
+metadata_bytecode_hash = "none"
+optimizer = true
+optimizer_runs = 200
+yul_optimizer = true

@@ -1,0 +1,8 @@
+/.lake/
+/artifacts/
+/cache/
+/out/
+foundry.lock
+
+.deployer-wallet.json
+.deployer-address.txt
